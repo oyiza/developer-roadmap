@@ -1,39 +1,13 @@
 {
-  "_hYN0gEi9BL24nptEtXWU": {
-    "title": "Introduction",
-    "description": "System design is the process of defining the elements of a system, as well as their interactions and relationships, in order to satisfy a set of specified requirements.\n\nIt involves taking a problem statement, breaking it down into smaller components and designing each component to work together effectively to achieve the overall goal of the system. This process typically includes analyzing the current system (if any) and determining any deficiencies, creating a detailed plan for the new system, and testing the design to ensure that it meets the requirements. It is an iterative process that may involve multiple rounds of design, testing, and refinement.\n\nIn software engineering, system design is a phase in the software development process that focuses on the high-level design of a software system, including the architecture and components.\n\nIt is also one of the important aspects of the interview process for software engineers. Most of the companies have a dedicated system design interview round, where they ask the candidates to design a system for a given problem statement. The candidates are expected to come up with a detailed design of the system, including the architecture, components, and their interactions. They are also expected to discuss the trade-offs involved in their design and the alternatives that they considered.",
-    "links": []
-  },
   "idLHBxhvcIqZTqmh_E8Az": {
     "title": "What is System Design?",
     "description": "System design is the process of defining the elements of a system, as well as their interactions and relationships, in order to satisfy a set of specified requirements.\n\nIt involves taking a problem statement, breaking it down into smaller components and designing each component to work together effectively to achieve the overall goal of the system. This process typically includes analyzing the current system (if any) and determining any deficiencies, creating a detailed plan for the new system, and testing the design to ensure that it meets the requirements. It is an iterative process that may involve multiple rounds of design, testing, and refinement.\n\nIn software engineering, system design is a phase in the software development process that focuses on the high-level design of a software system, including the architecture and components.\n\nIt is also one of the important aspects of the interview process for software engineers. Most of the companies have a dedicated system design interview round, where they ask the candidates to design a system for a given problem statement. The candidates are expected to come up with a detailed design of the system, including the architecture, components, and their interactions. They are also expected to discuss the trade-offs involved in their design and the alternatives that they considered.",
     "links": []
   },
-  "os3Pa6W9SSNEzgmlBbglQ": {
-    "title": "How to approach System Design?",
-    "description": "There are several steps that can be taken when approaching a system design:\n\n*   **Understand the problem**: Gather information about the problem you are trying to solve and the requirements of the system. Identify the users and their needs, as well as any constraints or limitations of the system.\n*   **Identify the scope of the system:** Define the boundaries of the system, including what the system will do and what it will not do.\n*   **Research and analyze existing systems:** Look at similar systems that have been built in the past and identify what worked well and what didn't. Use this information to inform your design decisions.\n*   **Create a high-level design:** Outline the main components of the system and how they will interact with each other. This can include a rough diagram of the system's architecture, or a flowchart outlining the process the system will follow.\n*   **Refine the design:** As you work on the details of the design, iterate and refine it until you have a complete and detailed design that meets all the requirements.\n*   **Document the design:** Create detailed documentation of your design for future reference and maintenance.\n*   **Continuously monitor and improve the system:** The system design is not a one-time process, it needs to be continuously monitored and improved to meet the changing requirements.\n\nNote that this is a general approach to System Design. For interview specific answers, see the following resources:",
-    "links": [
-      {
-        "title": "How to approach System Design?",
-        "url": "https://github.com/donnemartin/system-design-primer#how-to-approach-a-system-design-interview-question",
-        "type": "opensource"
-      },
-      {
-        "title": "What are system design questions?",
-        "url": "https://www.hiredintech.com/system-design",
-        "type": "article"
-      },
-      {
-        "title": "My System Design Template",
-        "url": "https://leetcode.com/discuss/career/229177/My-System-Design-Template",
-        "type": "article"
-      },
-      {
-        "title": "Intro to Architecture and Systems Design Interviews",
-        "url": "https://www.youtube.com/watch?v=ZgdS0EUmn70",
-        "type": "video"
-      }
-    ]
+  "approaching-system-design@os3Pa6W9SSNEzgmlBbglQ.md": {
+    "title": "Approaching System Design",
+    "description": "",
+    "links": []
   },
   "e_15lymUjFc6VWqzPnKxG": {
     "title": "Performance vs Scalability",
@@ -1321,10 +1295,16 @@
       }
     ]
   },
-  "queu-based-load-leveling@LncTxPg-wx8loy55r5NmV.md": {
-    "title": "Queu-based Load Leveling",
-    "description": "",
-    "links": []
+  "LncTxPg-wx8loy55r5NmV": {
+    "title": "Queue-Based Load Leveling",
+    "description": "Use a queue that acts as a buffer between a task and a service it invokes in order to smooth intermittent heavy loads that can cause the service to fail or the task to time out. This can help to minimize the impact of peaks in demand on availability and responsiveness for both the task and the service.\n\nLearn more from the following links:",
+    "links": [
+      {
+        "title": "Queue-Based Load Leveling pattern",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling",
+        "type": "article"
+      }
+    ]
   },
   "2ryzJhRDTo98gGgn9mAxR": {
     "title": "Publisher/Subscriber",
@@ -2062,5 +2042,10 @@
         "type": "article"
       }
     ]
+  },
+  "system-design-in-the-ai-era@Wkinqi6G9jKN_JlRGpmrL.md": {
+    "title": "System Design in the AI Era",
+    "description": "",
+    "links": []
   }
 }
